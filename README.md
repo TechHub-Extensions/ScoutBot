@@ -11,7 +11,7 @@
 [![Pytest](https://github.com/TechHub-Extensions/ScoutBot/actions/workflows/pytest.yml/badge.svg)](https://github.com/TechHub-Extensions/ScoutBot/actions/workflows/pytest.yml)
 
 <!-- stats start -->
-**515 subscribers · 6+ opportunities indexed · 30 sources** *(updated Nov 29, 2026)*
+**515 subscribers · 10+ opportunities indexed · 30 sources** *(updated Dec 06, 2026)*
 <!-- stats end -->
 
 ---
