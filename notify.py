@@ -421,6 +421,7 @@ def _build_personal_email(html_body, subject, recipient_email):
     msg["Subject"] = subject
     msg["From"]    = f"ScoutBot <{SENDER_EMAIL}>"
     msg["To"]      = recipient_email
+    msg["List-Unsubscribe"]      = f"<mailto:{SENDER_EMAIL}?subject=Unsubscribe>"
     msg.attach(MIMEText(html_body, "html"))
     return msg
 
